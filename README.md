@@ -1,6 +1,6 @@
 # Osama Maher Arafa - Backend Developer
 
-Welcome to my GitHub portfolio! Here, you’ll find projects and code samples that highlight my expertise as a backend developer with a strong foundation in web applications development. I have over 3 years of experience in developing and maintaining software systems and am committed to continuous learning and improvement.
+Welcome to my GitHub portfolio! Here, you’ll find projects and code samples that highlight my expertise as a backend developer with a strong foundation in web applications development. I have over 5 years of experience in developing and maintaining software systems and am committed to continuous learning and improvement.
 
 ---
 
